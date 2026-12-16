@@ -11,6 +11,6 @@ jobs:
     steps:
       - name: Web IDE Pull Request Check
         id: try-in-web-ide
-        uses: redhat-actions/try-in-web-ide@5cd0cae0eb96c2fb1673268173a821e35931b825 # v2.0.0
+        uses: redhat-actions/try-in-web-ide@61bdf4a40fd38b4138ffd5f082211fc29519e538 # v2.0.1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
